@@ -1,4 +1,4 @@
-#Sınav / Bilgi Yarışması Skor & Rapor Aracı / Gemini istedi
+
 def sinav_araci():
     from datetime import datetime
 
