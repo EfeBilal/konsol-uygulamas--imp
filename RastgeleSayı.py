@@ -1,10 +1,12 @@
-import random
+def rastgele_sayilar():
 
-rastgele_sayilar = []
-for a in range(5):
-  sayi = random.randint(1,100)
-  rastgele_sayilar.append(sayi)
-print("Şanslı sayılar: ",rastgele_sayilar)
+    import random
 
-sansli = random.choice(rastgele_sayilar)
-print("Günün sayısı: ",sansli)
+    uretilen_sayilar = []
+    for a in range(6):
+      sayi = random.randint(1,91)
+      uretilen_sayilar.append(sayi)
+    print("Şanslı sayılar: ",uretilen_sayilar)
+
+    
+rastgele_sayilar()
