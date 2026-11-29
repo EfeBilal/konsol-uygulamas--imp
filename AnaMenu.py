@@ -1,0 +1,13 @@
+
+print("╔══════════════════════════╗")
+print("║         ANA MENU         ║")
+print("╠══════════════════════════╣")
+print("║                          ║")
+print("║                          ║")
+print("║                          ║")
+print("║                          ║")
+print("║                          ║")
+print("║                          ║")
+print("║                          ║")
+print("║                          ║")
+print("║                          ║")

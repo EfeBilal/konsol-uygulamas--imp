@@ -17,11 +17,18 @@ def sinav_araci():
         else :
             puan_gecmisi.append(0)
 
+    toplam_puan = 0
+    for p in puan_gecmisi:
+        toplam_puan += p
+        
+
     
     tarih_saat = datetime.now().strftime("%d.%m.%Y %H:%M")
     print("Verilen cevaplar:", verilen_cevaplar)
     print("Puan geçmişi:", puan_gecmisi)
     print("Tarih / Saat:", tarih_saat)
+    print("toplam puan:",toplam_puan)
+    return toplam_puan
 
 sinav_araci()
 
