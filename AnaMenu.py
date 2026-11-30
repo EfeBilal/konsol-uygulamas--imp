@@ -10,7 +10,7 @@ print("║  6-Sıcaklık Çevirme      ║")
 print("║  7-Döviz Kuru            ║")
 print("╚══════════════════════════╝")
 
-secim = input("Secim yapiniz(1-6): ")
+secim = input("Secim yapiniz(1-7): ")
 
 if secim == "1" :
    from kodlar.OyunlarMenu import oyunlar 

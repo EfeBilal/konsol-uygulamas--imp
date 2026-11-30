@@ -1,7 +1,7 @@
 def AlanHesap():
 
     print("╔══════════════════════════╗")
-    print("║        MATEMATIK         ║")
+    print("║      ALAN HESAPLAMA      ║")
     print("╠══════════════════════════╣")
     print("║  1-Kare Alanı            ║")
     print("║  2-Dikdörtgen Alanı      ║")
