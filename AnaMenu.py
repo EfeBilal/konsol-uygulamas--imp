@@ -19,4 +19,3 @@ if secim == "2" :
    from MatAnaMenu import matematik
    matematik()
 
-   
