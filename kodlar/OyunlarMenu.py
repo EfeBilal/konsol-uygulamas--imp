@@ -13,22 +13,22 @@ def oyunlar():
 
     secim = input("secim yapınız(1-6): ")
     if secim == "1":
-        from TaşKğtMks import tkm
+        from kodlar.TaşKğtMks import tkm
         tkm()
     elif secim == "2":
-        from YaziTura import Yazi_Tura
+        from kodlar.YaziTura import Yazi_Tura
         Yazi_Tura()
     elif secim == "3":
-        from RastgeleSayı import rastgele_sayilar
+        from kodlar.RastgeleSayı import rastgele_sayilar
         rastgele_sayilar()
     elif secim == "4":
-        from ZarAtma import zaratma
+        from kodlar.ZarAtma import zaratma
         zaratma()
     elif secim == "5":
-        from XOX import xox_oyunu
+        from kodlar.XOX import xox_oyunu
         xox_oyunu()
     elif secim == "6":
-        from adamasmaca import adam_asmaca
+        from kodlar.adamasmaca import adam_asmaca
         adam_asmaca()
     else :
         print("Geçerli Bir Seçim Yapmadiniz.")
