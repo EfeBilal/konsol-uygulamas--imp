@@ -1,4 +1,3 @@
-
 def sinav_araci1():
     from datetime import datetime
 
@@ -94,13 +93,3 @@ def sinav_araci3():
     return toplam_puan
 
 sinav_araci3()
-
-    
-
-    
-
-
-        
-
-
-        
